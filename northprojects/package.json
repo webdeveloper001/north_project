@@ -7,7 +7,7 @@
   "license": "None",
   "private": true,
   "scripts": {
-    "build": "parcel build northprojects/browser/main.ts --out-dir northprojects/static",
+    "build": "node init && parcel build northprojects/browser/main.ts --out-dir northprojects/static",
     "watch": "parcel watch northprojects/browser/main.ts --out-dir northprojects/static --public-url ."
   },
   "dependencies": {
